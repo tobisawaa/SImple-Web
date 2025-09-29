@@ -70,6 +70,26 @@
             box-shadow: 0 8px 32px rgba(60, 60, 120, 0.25);
             border-color: #6366f1;
         }
+        .about-images {
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+        .about-images img {
+            max-width: 45%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(100, 100, 160, 0.12);
+            border: 2px solid #e0e7ff;
+            transition: transform 0.4s cubic-bezier(.25,.8,.25,1), box-shadow 0.4s;
+        }
+        .about-images img:hover {
+            transform: scale(1.06);
+            box-shadow: 0 8px 32px rgba(60, 60, 120, 0.25);
+            border-color: #6366f1;
+        }
         @media (max-width: 600px) {
             .container {
                 padding: 16px 6px;
@@ -79,6 +99,13 @@
             }
             h2 {
                 font-size: 1.1em;
+            }
+            .about-images {
+                flex-direction: column;
+                gap: 12px;
+            }
+            .about-images img {
+                max-width: 90%;
             }
         }
         .section-title {
@@ -105,10 +132,13 @@
     <div class="container">
         <h1>Welcome to My Misaki Tobisawa Biodata</h1>
         <img src="https://w0.peakpx.com/wallpaper/378/5/HD-wallpaper-anime-aokana-four-rhythm-across-the-blue-misaki-tobisawa.jpg" alt="Misaki Tobisawa Main">
-        <p>Misaki Tobisawa (鳶沢 みさき Tobisawa Misaki?) is one of the main heroines of the Aokana: Four Rhythm Across the Blue visual novel game and one of the main characters of the anime series. She is a classmate to Masaya Hinata and she is a young lady who enjoys flying with complete freedom.</p>
+        <p>Misaki Tobisawa (鳶沢 みさき Tobisawa Misaki) is one of the main heroines of the Aokana: Four Rhythm Across the Blue visual novel game and one of the main characters of the anime series. She is a classmate to Masaya Hinata and she is a young lady who enjoys flying with complete freedom.</p>
         
         <h2>About</h2>
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtGXIh7AG5YtI5fkbgxIbjJzMNX6G9cFJ03w&s" alt="Misaki Tobisawa About">
+        <div class="about-images">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtGXIh7AG5YtI5fkbgxIbjJzMNX6G9cFJ03w&s" alt="Misaki Tobisawa About">
+            <img src="https://wallpaper.forfun.com/fetch/a6/a6a60793e3e1cf11906c08ed45ae7ab6.jpeg" alt="Misaki Tobisawa Side">
+        </div>
         <p>Misaki is a young woman with long, straight black hair reaching down to her hips with a big, dark blue ribbon on the back of her head and large purple eyes.<br>
         Misaki is usually seen with a normal Kunahama school uniform, which consists of a white short-sleeved shirt, a sailor-like blue collar with a red ribbon hanging from it, and a navy blue skirt which her shirt tucks into. She also wears black stockings and black general Grav-shoes.<br>
         In her Flying Suit, Misaki wears a black suit, with the color yellow in various places, including around her chest, hips, collar, and shoes. She also wears yellow gloves and yellow/black competitive grav-shoes.<br>
@@ -126,9 +156,11 @@
             <li>Misaki is known for her cheerful and energetic personality. She is always willing to help others and is very friendly. She is also very competitive and loves to win.</li>
             <li>One day, Misaki received grav-shoes for her birthday and enjoyed flying around freely. Since she got bored easily, she often flew around challenging random people to a game of Flying Circus. Eventually, she challenged a depressed and nervous Masaya to a match and won, to the shock of Masaya, which results in him quitting FC.</li>
         </ul>
+        <h1>This is my Wife:3</h1>
         <img src="https://s1.zerochan.net/Tobisawa.Misaki.600.3787022.jpg" alt="Misaki Tobisawa Flying Circus">
         <div class="footer">
             <h1>That's all for now!</h1>
+            <h2>Thanks for scrolling this useless web about my wife twin✌️</h2>
             &copy; 2025 by Ridho Misaki's Husband :3
         </div>
     </div>
